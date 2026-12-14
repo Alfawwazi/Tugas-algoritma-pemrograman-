@@ -1,3 +1,4 @@
+// function implementation in c++
 #include<iostream>
 using namespace std;
 
