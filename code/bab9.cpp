@@ -11,7 +11,7 @@ struct mahasiswa {
 };
 
 int main() {
-    int input, tertinggi, indxTertgi;
+    int input, indxTertgi;
     float rr =0;
     cout << "masukan jumlah mahasiswa: ";
     cin >> input;
@@ -44,10 +44,10 @@ int main() {
 
     cout << "Mahasiswa dengan IPK tertinggi : ";
 
-    tertinggi = m[0].IPK;
+    float tertinggi = 0;
 
-    for (int i = 1; i <= input; i++){
-        if (tertinggi < m[i].IPK){
+    for (int i = 0; i <= input; i++){
+        if (m[i].IPK > tertinggi ){
             tertinggi = m[i].IPK;
             indxTertgi = i;
         }

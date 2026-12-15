@@ -1,3 +1,4 @@
 {
-    "editor.fontFamily": "jetbrains mono"
+    "editor.fontFamily": "jetbrains mono",
+    "editor.fontSize": 16
 }
